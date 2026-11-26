@@ -369,5 +369,4 @@ The same application architecture can work with different LLM providers, provide
 <<<<<<< HEAD
 **Math Confidence Coach — helping teachers refresh, understand and prepare mathematics lessons with AI.**
 =======
-**Math Confidence Coach — helping teachers refresh, understand and prepare mathematics lessons with AI.**
->>>>>>> deea81d4040e977cc2841461a3bced3fb93d8e54
+
