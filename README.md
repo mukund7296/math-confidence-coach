@@ -366,7 +366,7 @@ For example, you can request:
 
 The same application architecture can work with different LLM providers, provided they support the API format and features required by our integration.
 
-<<<<<<< HEAD
+## HEAD
 **Math Confidence Coach — helping teachers refresh, understand and prepare mathematics lessons with AI.**
 =======
 
